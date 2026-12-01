@@ -13,7 +13,7 @@ metadata:
     your own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -53,7 +53,7 @@ spec:
       title: "Fundamentals, Architecture & percli Setup"
       description: "What Perses is and its resource model, running and configuring Perses with Helm, and percli with authentication, roles and role bindings."
       weight: 10
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS106
           repository: "https://github.com/astrona-io/ATS106"
@@ -64,7 +64,7 @@ spec:
       title: "Multi-Pillar Datasources & Variable Scopes"
       description: "Prometheus, Loki, Tempo and Pyroscope datasources, global and project scopes, and dashboard variables that cascade across metrics, logs and traces."
       weight: 20
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS107
           repository: "https://github.com/astrona-io/ATS107"
@@ -75,7 +75,7 @@ spec:
       title: "Dashboard-as-Code With CUE & Go"
       description: "Dashboard-as-Code with the CUE and Go SDKs, building with percli dac, and linting and applying dashboards from a CI pipeline."
       weight: 25
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS108
           repository: "https://github.com/astrona-io/ATS108"
@@ -86,7 +86,7 @@ spec:
       title: "Open Specification & Grafana Migration"
       description: "The Perses open dashboard specification compared with Grafana's model, percli migrate, translation limits and checking query parity."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS109
           repository: "https://github.com/astrona-io/ATS109"
@@ -97,7 +97,7 @@ spec:
       title: "Embedded UI Packages & Plugin Development"
       description: "The @perses-dev npm packages, embedding Perses panels in a React application, and writing a panel plugin."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS110
           repository: "https://github.com/astrona-io/ATS110"
@@ -108,7 +108,7 @@ spec:
       title: "Kubernetes-Native Operations & The Perses Operator"
       description: "The Perses Operator and its custom resources, dashboards and datasources as Kubernetes objects, GitOps with Flux, and tenant isolation."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS111
           repository: "https://github.com/astrona-io/ATS111"
